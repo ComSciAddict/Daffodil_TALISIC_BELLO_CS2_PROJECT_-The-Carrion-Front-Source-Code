@@ -1,2 +1,3 @@
 # Daffodil_TALISIC_BELLO_CS2_PROJECT_-The-Carrion-Front-Source-Code
 Source code for "The carrion front".
+Despite APACHE LISCENSE 2.0, NO CHANGES TO COPIED CODE WILL BE CONSIDERED AS SOFTWARE CRACKING
